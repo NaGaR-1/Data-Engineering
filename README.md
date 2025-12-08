@@ -1,4 +1,3 @@
-النسخة الإنجليزية
 1. Project Overview
 
 SmartCityProject is a simulation of a smart city that processes real-time data. It collects and analyzes information from various sensors such as traffic, energy, and utilities to monitor city performance and support faster decision-making.
